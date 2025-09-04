@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Account - Hospital Management</title>
+  <link rel="stylesheet" href="css/create_account.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Create Account</h1>
+    <form id="createAccountForm">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" required />
+
+      <label for="role">Role</label>
+      <select id="role" required>
+        <option value="Doctor">Doctor</option>
+        <option value="Nurse">Nurse</option>
+      </select>
+
+      <button type="submit">Create Account</button>
+    </form>
+
+    <p>Already have an account? <a href="login.html">Login here</a></p>
+  </div>
+  <script src="js/create_account.js"></script>
+</body>
+</html>

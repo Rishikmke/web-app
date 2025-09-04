@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Patient List</title>
+  <link rel="stylesheet" href="css/nurse.css">
+</head>
+<body>
+  <div class="dashboard">
+    <h1>Patient List 🏥</h1>
+    <table id="patientList">
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>Patient Name</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <a href="nurse_dashboard.html" class="btn">⬅️ Back to Dashboard</a>
+  </div>
+
+  <!-- Popup -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup()">&times;</span>
+      <h3>Patient Details</h3>
+      <div id="popupDetails"></div>
+      <div class="popup-actions" style="margin-top:15px;">
+        <button onclick="editPatient()" class="btn edit-btn">✏️ Edit</button>
+        <button onclick="dischargePatient()" class="btn discharge-btn">🗑️ Discharge</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/patient_list.js"></script>
+</body>
+</html>

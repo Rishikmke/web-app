@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hospital Management - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <input type="text" id="email" placeholder="Enter Email" required>
+      <input type="password" id="password" placeholder="Enter Password" required>
+
+      <div class="role-select">
+        <label><input type="radio" name="role" value="nurse"> Nurse</label>
+        <label><input type="radio" name="role" value="doctor"> Doctor</label>
+      </div>
+
+      <button type="submit">Login</button>
+    </form>
+    <p class="login-text">Don't have an account? <a href="create_account.html">Create Account</a></p>
+  </div>
+  <script src="js/login.js"></script>
+</body>
+</html>

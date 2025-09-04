@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hospital Management - Admin Panel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="admin-container">
+    <h2>Admin Dashboard</h2>
+    <button id="logoutBtn">Logout</button>
+
+    <h3>👥 Users</h3>
+    <table id="usersTable">
+      <thead>
+        <tr>
+          <th>ID</th><th>Name</th><th>Email</th><th>Role</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <h3>🩺 Patients</h3>
+    <table id="patientsTable">
+      <thead>
+        <tr>
+          <th>ID</th><th>Name</th><th>DOB</th><th>Gender</th><th>Aadhar</th><th>Admit Date</th><th>Reason</th><th>Treatment</th><th>Room</th><th>Emergency</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
